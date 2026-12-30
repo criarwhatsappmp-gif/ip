@@ -1,0 +1,6 @@
+{
+  "name": "MScanner IP",
+  "description": "Scanner de rede IP profissional com autodetecção de sub-rede, identificação de MAC e fabricante, ping integrado, acesso web rápido, atualizador via ZIP e gerador de aplicativo Windows (.EXE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
